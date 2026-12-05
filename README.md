@@ -1,3 +1,5 @@
+![Cyber Duel NEXUS](cover.png)
+
 # Cyber Duel NEXUS
 
 **An AI-Powered Rock-Paper-Scissors Game**
